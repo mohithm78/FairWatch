@@ -16,6 +16,16 @@ Unlike traditional fairness tools that analyze models only before deployment, Fa
 
 ---
 
+# 🌐 Live Demo
+
+Experience FairWatch live:
+
+🔗 https://fair-watch.vercel.app/
+
+Explore the dashboard, monitor fairness metrics, inject bias scenarios, track fairness drift, and view AI-generated explanations in real time.
+
+---
+
 # ✨ Key Features
 
 ✅ Real-time AI model fairness monitoring
@@ -293,6 +303,10 @@ The seeder:
 ---
 
 # 🎥 Demo Flow (5 Minutes)
+
+Live Demo:
+
+🔗 https://fair-watch.vercel.app/
 
 1. Open dashboard.
 2. Show normal fairness status.
